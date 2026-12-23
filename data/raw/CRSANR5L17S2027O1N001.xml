@@ -1,0 +1,144 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<compteRendu xmlns="http://schemas.assemblee-nationale.fr/referentiel">
+  <uid>CRSANR5L17S2027O1N001</uid>
+  <seanceRef>RUANR5L17S2027IDS30918</seanceRef>
+  <sessionRef>SCR5A2027O1</sessionRef>
+  <metadonnees>
+    <dateSeance>20261001090000000</dateSeance>
+    <dateSeanceJour>jeudi 01 octobre 2026</dateSeanceJour>
+    <numSeanceJour>1</numSeanceJour>
+    <numSeance>1</numSeance>
+    <typeAssemblee>AN</typeAssemblee>
+    <legislature>17</legislature>
+    <session>Session ordinaire 2026-2027</session>
+    <nomFichierJo>20260001</nomFichierJo>
+    <validite>valide</validite>
+    <etat>complet</etat>
+    <diffusion>public</diffusion>
+    <version>avant_JO</version>
+    <environnement>PROD</environnement>
+    <heureGeneration>2026-10-08T16:21:33.000+02:00</heureGeneration>
+    <sommaire>
+      <presidentSeance id_syceron="4168245">Présidence de Mme Yaël Braun-Pivet</presidentSeance>
+      <sommaire1 valeur_pts_odj="1">
+        <titreStruct id_syceron="4168249">
+          <intitule>Ouverture de la session ordinaire</intitule>
+          <sousIntitule>0</sousIntitule>
+        </titreStruct>
+      </sommaire1>
+      <sommaire1 valeur_pts_odj="2">
+        <titreStruct id_syceron="4168252">
+          <intitule>Cessation de mandat et remplacement de députés</intitule>
+          <sousIntitule>0</sousIntitule>
+        </titreStruct>
+      </sommaire1>
+      <sommaire1 valeur_pts_odj="3">
+        <titreStruct id_syceron="4168260">
+          <intitule>Nomination du bureau</intitule>
+          <sousIntitule>0</sousIntitule>
+        </titreStruct>
+      </sommaire1>
+      <sommaire1 valeur_pts_odj="4">
+        <titreStruct id_syceron="4168268">
+          <intitule>Ordre du jour de la prochaine séance</intitule>
+        </titreStruct>
+      </sommaire1>
+    </sommaire>
+  </metadonnees>
+  <contenu>
+    <quantiemes>
+      <journee>Première séance du jeudi 01 octobre 2026</journee>
+      <session>Session ordinaire 2026-2027</session>
+    </quantiemes>
+    <ouvertureSeance nivpoint="1" valeur_ptsodj="0" ordinal_prise="1" id_preparation="3011620" ordre_absolu_seance="1" code_grammaire="OUV_SEAN_1_1" code_style="Présidence" code_parole="" sommaire="1" id_syceron="4168245" valeur="">
+      <orateurs/>
+      <texte>Présidence de Mme Yaël Braun-Pivet</texte>
+      <paragraphe valeur_ptsodj="0" ordinal_prise="1" id_preparation="3011621" ordre_absolu_seance="2" id_acteur="PA721908" id_mandat="PM843467" id_nomination_oe="0" id_nomination_op="PM845400" code_grammaire="OUV_SEAN_2_1" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4168246" valeur="" roledebat="president">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>721908</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="860.77">La séance est ouverte.</texte>
+      </paragraphe>
+      <paragraphe valeur_ptsodj="0" ordinal_prise="1" id_preparation="3011622" ordre_absolu_seance="3" code_grammaire="OUV_SEAN_2_2" code_style="Info Italiques" code_parole="" sommaire="0" id_syceron="4168247" valeur="">
+        <orateurs/>
+        <texte>
+          <italique>(La séance est ouverte à neuf heures.)</italique>
+        </texte>
+      </paragraphe>
+    </ouvertureSeance>
+    <point nivpoint="1" valeur_ptsodj="1" ordinal_prise="1" id_preparation="3011624" ordre_absolu_seance="5" code_grammaire="TITRE_TEXTE_DISCUSSION" code_style="Titre" code_parole="" sommaire="1" id_syceron="4168249" valeur=" ">
+      <orateurs/>
+      <texte>Ouverture de la session ordinaire</texte>
+      <paragraphe valeur_ptsodj="1" ordinal_prise="1" id_preparation="3011625" ordre_absolu_seance="6" id_acteur="PA721908" id_mandat="PM843467" id_nomination_oe="0" id_nomination_op="PM845400" code_grammaire="ODJ_APPEL_DISCUSSION" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4168250" valeur=" " roledebat="president">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>721908</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="868.40">Conformément au premier alinéa de l’article 28 de la Constitution, je déclare ouverte la session ordinaire 2026-2027.</texte>
+      </paragraphe>
+    </point>
+    <point nivpoint="1" valeur_ptsodj="2" ordinal_prise="1" id_preparation="3011627" ordre_absolu_seance="8" code_grammaire="TITRE_TEXTE_DISCUSSION" code_style="Titre" code_parole="" sommaire="1" id_syceron="4168252" valeur=" ">
+      <orateurs/>
+      <texte>Cessation de mandat et remplacement de députés</texte>
+      <paragraphe valeur_ptsodj="2" ordinal_prise="1" id_preparation="3011628" ordre_absolu_seance="9" id_acteur="PA721908" id_mandat="PM843467" id_nomination_oe="0" id_nomination_op="PM845400" code_grammaire="PAROLE_GENERIQUE" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4168253" valeur=" ">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>721908</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="877.91">Le premier ministre m’ayant informée qu’il avait décidé de prolonger les missions temporaires confiées à Mme Astrid Panosyan-Bouvet et à M. Hervé Berville, il a été pris acte, le 4 août à minuit, de leur remplacement, respectivement par Mme Emmanuelle Hoffman et par Mme Chantal Bouloux, à qui je souhaite la bienvenue.<italique> (Applaudissements sur les bancs des groupes EPR, DR, Dem et HOR.)</italique><br/>J’ai également pris acte de la cessation, le 25 juillet à minuit, du mandat de M. Harold Huwart, député de la 3<exposant>e</exposant> circonscription d’Eure-et-Loir, élu vice-président du conseil régional du Centre-Val de Loire le 25 juin.<br/>Par une communication du 7 septembre faite en application des articles L.O. 141-1 et L.O. 176 du code électoral, le ministre de l’intérieur m’a informée que M. Harold Huwart est remplacé jusqu’au renouvellement de l’Assemblée nationale par M. Éric Gérard, élu en même temps que lui à cet effet. Cher collègue, je vous souhaite la bienvenue.<italique> (Applaudissements sur les bancs des groupes EPR, DR, Dem, HOR et LIOT.)</italique><br/>Enfin, je vous informe que, le 27 septembre, M. Gabriel Amard, Mmes Valérie Bazin-Malgras, Manon Bouquin et Edwige Diaz, M. Franck Giletti, Mme Sylvie Josserand et MM. Loïc Kervran et Christophe Plassard ont été élus sénateurs. Je leur adresse mes félicitations.<italique> (Applaudissements sur les bancs des groupes RN, EPR, DR, Dem, HOR, LIOT et UDR.)</italique><br/>En conséquence, en application de l’article L.O. 137 du code électoral, ils ont cessé d’appartenir à l’Assemblée nationale à compter d’aujourd’hui.<br/>La vacance de leur siège ne sera toutefois constatée qu’à l’expiration du délai de recours contentieux ou, le cas échéant, après la décision du Conseil constitutionnel confirmant leur élection.</texte>
+      </paragraphe>
+    </point>
+    <point nivpoint="1" valeur_ptsodj="3" ordinal_prise="1" id_preparation="3011635" ordre_absolu_seance="16" code_grammaire="TITRE_TEXTE_DISCUSSION" code_style="Titre" code_parole="" sommaire="1" id_syceron="4168260" valeur=" ">
+      <orateurs/>
+      <texte>Nomination du bureau</texte>
+      <paragraphe valeur_ptsodj="3" ordinal_prise="1" id_preparation="3011636" ordre_absolu_seance="17" id_acteur="PA721908" id_mandat="PM843467" id_nomination_oe="0" id_nomination_op="PM845400" code_grammaire="ODJ_APPEL_DISCUSSION" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4168261" valeur=" " roledebat="president">
+        <orateurs>
+          <orateur>
+            <nom>Mme la présidente</nom>
+            <id>721908</id>
+            <qualite/>
+          </orateur>
+        </orateurs>
+        <texte stime="987.21">L’ordre du jour appelle la nomination des six vice-présidents, des trois questeurs et des douze secrétaires de l’Assemblée nationale.<br/>En application de l’article 10, alinéa 3, du règlement, les présidents des groupes se sont réunis mardi 29 septembre après-midi. J’ai constaté qu’ils étaient parvenus à un accord, au sens de l’alinéa 8 du même article, sur la répartition des postes et l’ordre de présentation des candidats.<br/>Je proclame donc, dans l’ordre de leur présentation, vice-présidents :<br/> Mme Nadège Abomangoli ;<br/> Mme Clémence Guetté ;<br/> M. Christophe Blanchet ;<br/> Mme Marie-Agnès Poussier-Winsback ;<br/> M. Sébastien Chenu ;<br/> Mme Hélène Laporte.<br/><italique> (Applaudissements.)</italique><br/>Je proclame questeures :<br/> Mme Christine Pirès Beaune ;<br/> Mme Brigitte Klinkert ;<br/> Mme Michèle Tabarot.<br/><italique> (Applaudissements.)</italique><br/>Enfin, je proclame secrétaires :<br/> M. Xavier Breton ;<br/> Mme Blandine Brocard ;<br/> M. Gaëtan Dussausaye ;<br/> M. Iñaki Echaniz ;<br/> Mme Marine Hamelet ;<br/> M. Pierre Henriet ;<br/> M. Maxime Michelet ;<br/> M. Sébastien Peytavie ;<br/> Mme Mereana Reid Arbelot ;<br/> Mme Sabrina Sebaihi ;<br/> M. Bertrand Sorre ;<br/> M. David Taupiac.<br/><italique> (Applaudissements.)</italique><br/>Le bureau de l’Assemblée nationale est donc constitué. Sa composition sera notifiée au président de la République, au premier ministre et au président du Sénat et publiée au<italique> Journal officiel</italique>.</texte>
+      </paragraphe>
+    </point>
+    <finSeance>
+      <point nivpoint="1" valeur_ptsodj="4" ordinal_prise="1" id_preparation="3011643" ordre_absolu_seance="24" code_grammaire="FIN_SEAN_1_2" code_style="Titre" code_parole="" sommaire="1" id_syceron="4168268" valeur=" ">
+        <orateurs/>
+        <texte>Ordre du jour de la prochaine séance</texte>
+        <paragraphe valeur_ptsodj="4" ordinal_prise="1" id_preparation="3011644" ordre_absolu_seance="25" id_acteur="PA721908" id_mandat="PM843467" id_nomination_oe="0" id_nomination_op="PM845400" code_grammaire="FIN_SEAN_2_1" code_style="NORMAL" code_parole="" sommaire="0" id_syceron="4168269" valeur=" " roledebat="president">
+          <orateurs>
+            <orateur>
+              <nom>Mme la présidente</nom>
+              <id>721908</id>
+              <qualite/>
+            </orateur>
+          </orateurs>
+          <texte stime="1082.79">Prochaine séance, cet après-midi, à quinze heures :<br/> Discussion de la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants ;<br/> Discussion de la proposition de loi organique visant à adapter l’autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales.<br/> La séance est levée.</texte>
+        </paragraphe>
+        <paragraphe valeur_ptsodj="4" ordinal_prise="1" id_preparation="3011645" ordre_absolu_seance="26" code_grammaire="FIN_SEAN_2_4" code_style="Info Italiques" code_parole="" sommaire="0" id_syceron="4168270" valeur=" ">
+          <orateurs/>
+          <texte>
+            <italique>(La séance est levée à neuf heures cinq.)</italique>
+          </texte>
+        </paragraphe>
+        <paragraphe valeur_ptsodj="4" ordinal_prise="1" id_preparation="3011646" ordre_absolu_seance="27" code_grammaire="FIN_SEAN_2_5" code_style="Signature droite" code_parole="" sommaire="0" id_syceron="4168271" valeur=" ">
+          <orateurs/>
+          <texte>
+            <italique>La directrice des comptes rendus par intérim<br/> Pascale Mesnier</italique>
+          </texte>
+        </paragraphe>
+      </point>
+    </finSeance>
+  </contenu>
+</compteRendu>
