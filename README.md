@@ -1,5 +1,7 @@
 # Prédire les réactions lors des questions au gouvernement à l'assemblée nationale
 
+[Google Colab](https://colab.research.google.com/drive/1trs0N0PAB90sC7sfCoxGdChms4Qoamwq?usp=sharing)
+
 Texte d'une question au gouvernement (autrement dit, sans connaitre le nom ou le groupe du député) => quels groupes politiques réagiront positivement (e.g. applaudissements) ou négativement (e.g. exclamations, protestations, huées)
 
 ## Tâches
@@ -94,20 +96,6 @@ Modèles téléchargés depuis HuggingFace et exécutés dans le notebook, sans 
 Livrables. Un notebook structuré mêlant cellules de textes et cellules de tout le code, pré-exécuté avec toutes les sorties visibles ; les labels de l'étape 1 sérialisés ; un rapport de 4 pages maximum (intro et objective, conclusion, limites, et amélioration potentielle,...).
 
 ## Random shit
-
-- Set up Google Colab notebook with an NVIDIA T4 GPU (15 GB VRAM).
-- [ ] Install required Python libraries.
-  - [ ] `transformers`
-  - [ ] `datasets`
-  - [ ] `peft`
-  - [ ] `torch`
-  - [ ] `accelerate`
-  - [ ] `lxml`
-  - [ ] `scikit-learn`
-  - [ ] `evaluate`
-- [ ] Verify Hugging Face model access.
-- [ ] Define a common data format for all pipeline stages.
-
 
 1. **Stage 1 terminology:** The description seems to mix two tasks: generating labels from stage directions and specializing an encoder from question text. I interpret the first as weak-label generation and the second as the actual predictive task.
 2. **Next-token probabilities:** This approach needs careful implementation because group names and reaction labels may consist of multiple tokens. You cannot necessarily compare the probability of just one token.
